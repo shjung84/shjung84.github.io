@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shjung84 — 매일 쓰다 불편해서 만든 앱들</title>
+<meta name="description" content="맥과 웹에서 쓰는 작은 도구 모음. 전부 무료로 받을 수 있고, 코드도 공개되어 있어요.">
+<meta property="og:title" content="shjung84 — 매일 쓰다 불편해서 만든 앱들">
+<meta property="og:description" content="맥과 웹에서 쓰는 작은 도구 모음. 전부 무료로 받을 수 있어요.">
+<meta property="og:image" content="https://shjung84.github.io/assets/spellfix.png">
+<link rel="icon" href="assets/spellfix.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap top">
+    <a class="logo" href="./"><span aria-hidden="true">S</span>SH.Jung</a>
+    <nav>
+      <a href="#apps">앱</a>
+      <a href="#about">만든 사람</a>
+      <a href="https://github.com/shjung84">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <h1 class="display">매일 쓰다<br>불편해서<br>만든 앱들</h1>
+      <p>맥과 웹에서 쓰는 작은 도구를 만들고 있어요. 전부 무료로 받을 수 있고, 코드도 공개되어 있어요.</p>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="#apps">앱 둘러보기</a>
+        <a class="btn btn-line" href="https://github.com/shjung84">GitHub</a>
+      </div>
+    </div>
+
+    <div class="hero-demo" data-proofread>
+      <div class="mail" aria-hidden="true">
+        <div class="mail-bar"><i></i><i></i><i></i>새로운 메일</div>
+        <div class="mail-body">
+          <div class="mail-to">받는 사람: 팀장님</div>
+          <span class="mail-sel">내일 회의 몇일로 할지 정해서알려주세요. 자료는 공유폴더에 올려놧어요.</span>
+        </div>
+      </div>
+      <div class="panel" role="group" aria-label="맞춤법검사 결과 창 예시">
+        <div class="panel-body">내일 회의 <button type="button" class="fix" data-from="몇일로" data-to="며칠로">며칠로</button> 할지 <button type="button" class="fix green" data-from="정해서알려주세요" data-to="정해서 알려주세요">정해서 알려주세요</button>. 자료는 <button type="button" class="fix green" data-from="공유폴더에" data-to="공유 폴더에">공유 폴더에</button> <button type="button" class="fix" data-from="올려놧어요" data-to="올려놨어요">올려놨어요</button>.</div>
+        <div class="panel-bar">
+          <span>색칠된 부분을 누르면 원래대로</span>
+          <span><kbd class="key-sm">↵</kbd>바꿔 넣기 <kbd class="key-sm">esc</kbd>취소</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" class="dark">
+    <div class="wrap apps">
+      <div class="section-head">
+        <h2 class="display">앱</h2>
+        <span id="app-count"></span>
+      </div>
+      <div id="app-list"></div>
+      <div class="slot"><i aria-hidden="true"></i>다음 앱을 만드는 중이에요</div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <h2 class="display">만든 사람</h2>
+    <div class="about-body">
+      <p class="name">SH.Jung</p>
+      <p class="muted">앱을 쓰다 문제가 생기면 각 앱 GitHub 저장소의 이슈로 알려 주세요.</p>
+      <a class="btn btn-line" href="https://github.com/shjung84">GitHub 프로필</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 shjung84</span>
+    <span>개인이 만든 앱이라 애플 개발자 서명이 없어요</span>
+  </div>
+</footer>
+
+<template id="app-card">
+  <article class="app-card">
+    <img alt="" width="160" height="160">
+    <div class="app-info">
+      <div class="app-title">
+        <div class="app-name">
+          <h3 class="display"><a></a></h3>
+          <ul class="platforms" aria-label="지원 플랫폼"></ul>
+        </div>
+        <span class="app-ver"></span>
+      </div>
+      <p></p>
+      <ul class="tags"></ul>
+    </div>
+    <div class="app-actions">
+      <a class="btn btn-yellow" data-dl>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="M6 11l6 6 6-6"/><path d="M5 20h14"/></svg>
+        다운로드
+      </a>
+      <a class="btn btn-dark-line" data-more>자세히 보기</a>
+    </div>
+  </article>
+</template>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

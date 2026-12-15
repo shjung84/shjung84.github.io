@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>맞춤법검사 — 단축키 한 번으로 맞춤법 고치는 맥 앱</title>
+<meta name="description" content="맥의 어느 앱에서든 선택한 글을 네이버 맞춤법 검사기로 교정해 바로 바꿔 넣는 메뉴바 앱. 무료.">
+<meta property="og:title" content="맞춤법검사 — 단축키 한 번으로 맞춤법 고치는 맥 앱">
+<meta property="og:description" content="메모, 메일, 카카오톡, 노션, 캡컷까지. 어디서든 ⌥⌘K 한 번으로 맞춤법을 고쳐요.">
+<meta property="og:image" content="https://shjung84.github.io/assets/spellfix.png">
+<link rel="icon" href="../assets/spellfix.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap top">
+    <a class="logo" href="../"><span aria-hidden="true">S</span>SH.Jung</a>
+    <nav>
+      <a href="../#apps">모든 앱</a>
+      <a href="https://github.com/shjung84/SpellFix">소스 코드</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="detail-head" data-app="spellfix">
+    <div class="wrap">
+      <img src="../assets/spellfix.png" alt="맞춤법검사 앱 아이콘" width="136" height="136">
+      <div class="detail-head-copy">
+        <ul class="tags tags-light">
+          <li data-ver>v1.3</li>
+          <li>애플 실리콘: macOS 11 이상</li>
+          <li>인텔: macOS 13 이상</li>
+          <li>무료</li>
+        </ul>
+        <div class="app-name">
+          <h1 class="display">맞춤법검사</h1>
+          <ul class="platforms" aria-label="지원 플랫폼"><li>Mac</li></ul>
+        </div>
+        <p>메모, 메일, 카카오톡, 노션, 캡컷까지. 복사와 붙여넣기가 되는 곳이면 어디서든 단축키 한 번으로 맞춤법을 고쳐요.</p>
+        <div class="row">
+          <a class="btn btn-dark btn-dl" data-dl href="https://github.com/shjung84/SpellFix/releases/latest/download/SpellFix.dmg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="M6 11l6 6 6-6"/><path d="M5 20h14"/></svg>
+            다운로드 (DMG, 0.6MB)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block center">
+    <h2 class="display">글을 선택하고, 이 세 개만 누르면 끝</h2>
+    <p class="block-lead">브라우저를 열고, 복사하고, 검사기에 붙여넣고, 다시 복사할 필요가 없어요.</p>
+    <div class="keys" role="img" aria-label="단축키 option, command, K">
+      <kbd class="keycap"><b>⌥</b>option</kbd>
+      <kbd class="keycap"><b>⌘</b>command</kbd>
+      <kbd class="keycap k">K</kbd>
+    </div>
+  </section>
+
+  <section class="demo">
+    <div class="wrap">
+      <div class="demo-copy">
+        <h2 class="display">마우스 옆에 결과가 떠요</h2>
+        <p>↵ 를 누르면 고친 글이 원래 자리에 들어가요. 고치고 싶지 않은 부분은 눌러서 되돌리면 돼요. 직접 눌러 보세요.</p>
+        <ul class="legend">
+          <li style="--c: var(--red)"><i></i>맞춤법</li>
+          <li style="--c: var(--green)"><i></i>띄어쓰기</li>
+          <li style="--c: var(--purple)"><i></i>표준어 의심</li>
+          <li style="--c: var(--blue)"><i></i>통계적 교정</li>
+        </ul>
+      </div>
+      <div class="panel" role="group" aria-label="맞춤법검사 결과 창 예시" data-proofread>
+        <div class="panel-body">이번 주 <button type="button" class="fix" data-from="몇일" data-to="며칠">며칠</button>에 <button type="button" class="fix green" data-from="만날수" data-to="만날 수">만날 수</button> 있는지 <button type="button" class="fix purple" data-from="알려주셈" data-to="알려 주세요">알려 주세요</button>. 장소는 <button type="button" class="fix" data-from="왠만하면" data-to="웬만하면">웬만하면</button> 회사 근처로 할게요.</div>
+        <div class="panel-bar"><span><kbd class="key-sm">↵</kbd>바꿔 넣기 <kbd class="key-sm">esc</kbd>취소</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <h2 class="display">설치는 처음 한 번만</h2>
+    <ol class="steps">
+      <li><div class="n" aria-hidden="true">1</div><h3>앱 옮기기</h3><p>SpellFix.dmg 를 열고 맞춤법검사를 Applications 폴더로 끌어다 놓아요.</p></li>
+      <li><div class="n" aria-hidden="true">2</div><h3>보안 경고 넘기기</h3><p>경고가 뜨면 완료를 누르고, 시스템 설정 › 개인정보 보호 및 보안 맨 아래의 그래도 열기를 눌러요.</p></li>
+      <li><div class="n" aria-hidden="true">3</div><h3>손쉬운 사용 켜기</h3><p>시스템 설정 › 개인정보 보호 및 보안 › 손쉬운 사용에서 맞춤법검사를 켜요.</p></li>
+      <li><div class="n" aria-hidden="true">4</div><h3>자동 실행 (선택)</h3><p>시스템 설정 › 일반 › 로그인 항목에 추가하면 맥을 켤 때마다 자동으로 실행돼요.</p></li>
+    </ol>
+    <p class="install-tip">터미널이 편하면 2번 대신 <code>xattr -dr com.apple.quarantine /Applications/맞춤법검사.app</code><br>이전 버전에서 업데이트했다면 손쉬운 사용 목록에서 맞춤법검사를 지웠다가 다시 추가해 주세요.</p>
+  </section>
+
+  <section class="dark log">
+    <div class="wrap">
+      <h2 class="display">업데이트 기록</h2>
+      <ol class="log-list" data-log>
+        <li><div class="log-ver"><b>v1.3</b><span>2026. 12. 15.</span></div><div class="log-body">메뉴바 아이콘이 Abc 에서 맞 으로 바뀌었어요. 메뉴에 현재 버전이 보이고, 새 버전이 나오면 알려 줘요.</div></li>
+        <li><div class="log-ver"><b>v1.2</b><span>2026. 12. 15.</span></div><div class="log-body">화면 아래쪽에서 교정 창이 잘리던 문제를 고쳤어요. 인텔 맥은 macOS 13 이상이 필요해요.</div></li>
+        <li><div class="log-ver"><b>v1.1</b><span>2026. 10. 20.</span></div><div class="log-body">esc 로 닫을 때 그사이 바뀐 클립보드를 지키도록 했어요.</div></li>
+        <li><div class="log-ver"><b>v1.0</b><span>2026. 10. 20.</span></div><div class="log-body">첫 공개.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap note">
+    <div class="note-box">
+      <b>알아두세요</b>
+      선택한 글은 검사를 위해 네이버로 전송돼요. 비밀번호나 개인정보는 검사하지 마세요. 네이버 공식 API 가 아니라서 네이버 쪽이 바뀌면 동작이 멈출 수 있어요. 그럴 땐 <a href="https://github.com/shjung84/SpellFix/issues">이슈</a>로 알려 주세요.
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 shjung84</span>
+    <span>개인이 만든 앱이라 애플 개발자 서명이 없어요</span>
+  </div>
+</footer>
+
+<script type="module" src="../js/detail.js"></script>
+</body>
+</html>
