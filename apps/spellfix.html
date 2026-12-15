@@ -26,7 +26,7 @@
 </header>
 
 <main>
-  <section class="detail-head" data-app="spellfix">
+  <section class="detail-head" data-app="spellfix" style="--head-bg: #FFF0F5; --head-accent: #C92E68; --head-line: #F3D3E0">
     <div class="wrap">
       <img src="../assets/spellfix.png" alt="맞춤법검사 앱 아이콘" width="136" height="136">
       <div class="detail-head-copy">
@@ -73,9 +73,21 @@
           <li style="--c: var(--blue)"><i></i>통계적 교정</li>
         </ul>
       </div>
-      <div class="panel" role="group" aria-label="맞춤법검사 결과 창 예시" data-proofread>
-        <div class="panel-body">이번 주 <button type="button" class="fix" data-from="몇일" data-to="며칠">며칠</button>에 <button type="button" class="fix green" data-from="만날수" data-to="만날 수">만날 수</button> 있는지 <button type="button" class="fix purple" data-from="알려주셈" data-to="알려 주세요">알려 주세요</button>. 장소는 <button type="button" class="fix" data-from="왠만하면" data-to="웬만하면">웬만하면</button> 회사 근처로 할게요.</div>
-        <div class="panel-bar"><span><kbd class="key-sm">↵</kbd>바꿔 넣기 <kbd class="key-sm">esc</kbd>취소</span></div>
+      <div class="hero-demo" data-proofread>
+        <div class="mail" aria-hidden="true">
+          <div class="mail-bar"><i></i><i></i><i></i>새로운 메일</div>
+          <div class="mail-body">
+            <div class="mail-to">받는 사람: 민지</div>
+            <span class="mail-sel">이번 주 몇일에 만날수 있는지 알려주셈. 장소는 왠만하면 회사 근처로 할게요.</span>
+          </div>
+        </div>
+        <div class="panel" role="group" aria-label="맞춤법검사 결과 창 예시">
+          <div class="panel-body">이번 주 <button type="button" class="fix" data-from="몇일" data-to="며칠">며칠</button>에 <button type="button" class="fix green" data-from="만날수" data-to="만날 수">만날 수</button> 있는지 <button type="button" class="fix purple" data-from="알려주셈" data-to="알려 주세요">알려 주세요</button>. 장소는 <button type="button" class="fix" data-from="왠만하면" data-to="웬만하면">웬만하면</button> 회사 근처로 할게요.</div>
+          <div class="panel-bar">
+            <span>색칠된 부분을 누르면 원래대로</span>
+            <span><kbd class="key-sm">↵</kbd>바꿔 넣기 <kbd class="key-sm">esc</kbd>취소</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>

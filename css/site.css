@@ -139,7 +139,7 @@ kbd { font-family: inherit; }
 .foot { border-top: 1px solid var(--line); }
 .foot .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 18px; padding-bottom: 28px; font-size: 11px; color: var(--muted); }
 
-.detail-head { background: var(--pink-bg); }
+.detail-head { background: var(--head-bg, var(--pink-bg)); }
 .detail-head .wrap { display: flex; flex-wrap: wrap; gap: 26px; align-items: flex-start; padding-top: 40px; padding-bottom: 40px; }
 .detail-head img { width: 100px; height: 100px; display: block; flex: 0 0 auto; margin-top: -10px; }
 .detail-head-copy { flex: 1 1 420px; min-width: 0; }
@@ -148,8 +148,8 @@ kbd { font-family: inherit; }
 .detail-head .row { display: flex; gap: 12px 16px; flex-wrap: wrap; align-items: center; }
 .tags-light { margin: 0 0 10px; gap: 6px; font-size: 11px; line-height: 1.6; }
 .detail-head .app-name { gap: 10px; }
-.detail-head .platforms li { border-color: var(--pink); color: var(--pink); font-size: 11px; padding: 0 8px; }
-.tags-light li { padding: 2px 9px; background: #FFFFFF; border: 1px solid #F3D3E0; color: #4A4350; }
+.detail-head .platforms li { border-color: var(--head-accent, var(--pink)); color: var(--head-accent, var(--pink)); font-size: 11px; padding: 0 8px; }
+.tags-light li { padding: 2px 9px; background: #FFFFFF; border: 1px solid var(--head-line, #F3D3E0); color: #4A4350; }
 .btn-dl { padding: 0 16px; font-weight: 700; }
 .detail-head .btn { min-height: 36px; font-size: 13px; border-radius: 9px; }
 .detail-head .btn svg { width: 15px; height: 15px; }
@@ -183,6 +183,9 @@ kbd { font-family: inherit; }
 .demo .panel-body { padding: 14px 16px; font-size: 13px; line-height: 1.85; }
 .demo .panel-bar { padding: 6px 12px; font-size: 11px; }
 .demo .panel-bar { justify-content: flex-end; }
+.demo .hero-demo { margin: 0; }
+.demo .hero-demo .panel-bar { justify-content: space-between; }
+.demo .mail { background: #FFFFFF; }
 .legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; margin: 0; padding: 0; list-style: none; font-size: 12px; }
 .legend li { display: flex; align-items: center; gap: 8px; }
 .legend i { width: 10px; height: 10px; border-radius: 3px; background: var(--c); }

@@ -16,6 +16,11 @@ function downloadLabel(app, rel) {
 
 // 상세 페이지 공통 헤더: 아이콘, 태그, 제목, 소개, 다운로드
 export function renderDetailHead(root, app, rel, base = "") {
+  const theme = app.theme ?? {};
+  if (theme.bg) root.style.setProperty("--head-bg", theme.bg);
+  if (theme.accent) root.style.setProperty("--head-accent", theme.accent);
+  if (theme.line) root.style.setProperty("--head-line", theme.line);
+
   const wrap = el("div", { class: "wrap" });
 
   wrap.append(el("img", { src: base + app.icon, alt: `${app.name} 앱 아이콘`, width: "136", height: "136" }));
