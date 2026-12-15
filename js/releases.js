@@ -15,13 +15,16 @@ export function escapeHtml(s) {
   return String(s).replace(/[&<>"]/g, (c) => ESC[c]);
 }
 
-// 릴리스 본문의 "## 변경 사항" 목록 추출
+const CHANGE_HEADINGS = ["변경 사항", "새 기능", "바뀐 것", "고친 것", "기능"];
+
+// 릴리스 본문의 변경 구역 목록 추출
 export function parseChanges(body) {
   if (!body) return [];
-  const sec = body.replace(/\r\n/g, "\n").split(/^##\s+/m).find((s) => s.startsWith("변경 사항"));
-  if (!sec) return [];
-  return sec
-    .split("\n")
+  return body
+    .replace(/\r\n/g, "\n")
+    .split(/^#{2,}\s+/m)
+    .filter((sec) => CHANGE_HEADINGS.some((h) => sec.startsWith(h)))
+    .flatMap((sec) => sec.split("\n"))
     .filter((l) => l.startsWith("- "))
     .map((l) => escapeHtml(l.slice(2).replace(/\*\*(.+?)\*\*/g, "$1").replace(/`(.+?)`/g, "$1")).trim());
 }

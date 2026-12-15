@@ -18,5 +18,45 @@
       "dmg": "https://github.com/shjung84/SpellFix/releases/latest/download/SpellFix.dmg",
       "size": 623360
     }
+  },
+  {
+    "id": "maccrumbs",
+    "name": "MacCrumbs",
+    "repo": "shjung84/MacCrumbs",
+    "icon": "assets/maccrumbs.png",
+    "page": "apps/maccrumbs.html",
+    "summary": "캐시, 로그, 개발 산출물, 영상 편집 찌꺼기를 카테고리별로 찾아서 지울 것만 골라 정리하는 맥 앱이에요.",
+    "platforms": ["Mac"],
+    "tags": ["애플 실리콘: macOS 11 이상", "인텔: macOS 11 이상", "무료"],
+    "detail": {
+      "tagline": "유저 캐시, Xcode 아카이브, 영상 편집 캐시, 오래된 다운로드까지. 바로 지워도 되는 것과 조심할 것을 나눠 보여주고, 고른 것만 지워요.",
+      "fileType": "DMG"
+    },
+    "fallback": {
+      "tag": "v0.6.0",
+      "date": "2026-12-15",
+      "dmg": "https://github.com/shjung84/MacCrumbs/releases/download/v0.6.0/MacCrumbs_0.6.0_universal.dmg",
+      "size": 10239118
+    }
+  },
+  {
+    "id": "joinedsite",
+    "name": "JoinedSite",
+    "repo": "shjung84/JoinedSite",
+    "icon": "assets/joinedsite.png",
+    "page": "apps/joinedsite.html",
+    "summary": "메일함과 카카오·네이버 간편로그인을 훑어서 내가 가입한 사이트를 한곳에 모아 보고 정리하게 도와주는 맥 앱이에요.",
+    "platforms": ["Mac"],
+    "tags": ["애플 실리콘: macOS 14 이상", "인텔 미지원", "무료"],
+    "detail": {
+      "tagline": "메일, 카카오, 네이버 계정을 연결하면 가입 흔적을 찾아 목록으로 만들어 줘요. 안 쓰는 곳은 탈퇴 화면을 바로 열고, 데이터는 이 맥 안에만 저장해요.",
+      "fileType": "DMG"
+    },
+    "fallback": {
+      "tag": "v0.1.0",
+      "date": "2026-12-15",
+      "dmg": "https://github.com/shjung84/JoinedSite/releases/download/v0.1.0/JoinedSite_0.1.0_aarch64.dmg",
+      "size": 2714970
+    }
   }
 ]

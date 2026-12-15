@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacCrumbs — 맥 캐시·찌꺼기 골라 지우는 정리 앱</title>
+<meta name="description" content="macOS 캐시, 로그, 개발 산출물, 영상 편집 찌꺼기를 카테고리별로 스캔해 골라 지우는 정리 앱. 무료.">
+<meta property="og:title" content="MacCrumbs — 맥 캐시·찌꺼기 골라 지우는 정리 앱">
+<meta property="og:description" content="지워도 되는 것과 조심할 것을 나눠 보여주고, 고른 것만 지워요.">
+<meta property="og:image" content="https://shjung84.github.io/assets/maccrumbs.png">
+<link rel="icon" href="../assets/maccrumbs.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+<header class="site-top">
+  <div class="wrap top">
+    <a class="logo" href="../"><span aria-hidden="true">S</span>SH.Jung</a>
+    <nav>
+      <a href="../#apps">모든 앱</a>
+      <a href="https://github.com/shjung84/MacCrumbs">소스 코드</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="detail-head" data-app="maccrumbs">
+    <div class="wrap">
+      <img src="../assets/maccrumbs.png" alt="MacCrumbs 앱 아이콘" width="100" height="100">
+      <div class="detail-head-copy">
+        <ul class="tags tags-light"><li data-ver>v0.6.0</li><li>애플 실리콘: macOS 11 이상</li><li>인텔: macOS 11 이상</li><li>무료</li></ul>
+        <div class="app-name">
+          <h1 class="display">MacCrumbs</h1>
+          <ul class="platforms" aria-label="지원 플랫폼"><li>Mac</li></ul>
+        </div>
+        <p>유저 캐시, Xcode 아카이브, 영상 편집 캐시, 오래된 다운로드까지. 바로 지워도 되는 것과 조심할 것을 나눠 보여주고, 고른 것만 지워요.</p>
+        <div class="row">
+          <a class="btn btn-dark btn-dl" data-dl href="https://github.com/shjung84/MacCrumbs/releases/download/v0.6.0/MacCrumbs_0.6.0_universal.dmg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="M6 11l6 6 6-6"/><path d="M5 20h14"/></svg>다운로드 (DMG, 9.8MB)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block center">
+    <h2 class="display">지울 수 있는 용량부터 보여줘요</h2>
+    <p class="block-lead">스캔 한 번이면 캐시와 찌꺼기가 어디에 얼마나 쌓였는지 한 화면에 모여요.</p>
+    <figure class="shot"><img src="../assets/maccrumbs-dashboard.jpg" alt="MacCrumbs 대시보드. 지울 수 있는 항목 29.1GB, 디스크와 메모리 사용량" width="1200" height="769" loading="lazy"></figure>
+  </section>
+
+  <section class="demo">
+    <div class="wrap">
+      <div class="demo-copy">
+        <h2 class="display">지워도 되는 것만 골라요</h2>
+        <p>항목마다 등급이 붙어 있어요. 다시 만들어지는 캐시는 바로 지우고, 내 파일일 수 있는 건 휴지통으로 보내요.</p>
+        <ul class="grades">
+          <li style="--c: var(--green)"><b>A</b><span><strong>바로 삭제</strong> 앱이 다시 만드는 캐시</span></li>
+          <li style="--c: var(--pink)"><b>B</b><span><strong>휴지통으로</strong> 사용자 데이터일 수 있는 항목. 하나씩 골라요</span></li>
+          <li style="--c: var(--muted)"><b>!</b><span><strong>대용량 파일</strong> 전체 선택에서 빠져요. 직접 골라야 정리돼요</span></li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="../assets/maccrumbs-category.jpg" alt="영상 편집 캐시 카테고리 상세 화면" width="1200" height="769" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <h2 class="display">이런 걸 찾아서 정리해요</h2>
+    <ul class="steps plain">
+      <li><h3>캐시와 로그</h3><p>유저 캐시, 브라우저 캐시, 메일 첨부 캐시, 로그 파일</p></li>
+      <li><h3>개발 산출물</h3><p>개발 캐시, Xcode 아카이브, iOS 백업</p></li>
+      <li><h3>영상 편집 캐시</h3><p>CapCut 프록시, 썸네일, 파형. 효과·폰트 같은 리소스는 빼고 골라요</p></li>
+      <li><h3>휴지통과 다운로드</h3><p>휴지통, 오래된 다운로드, 대용량 파일, 깨진 시작 항목</p></li>
+      <li><h3>앱 삭제</h3><p>안 쓰는 앱과 관련 파일을 미리 보고 같이 휴지통으로 보내요</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap block block-tight">
+    <h2 class="display">설치는 처음 한 번만</h2>
+    <ol class="steps">
+      <li><div class="n" aria-hidden="true">1</div><h3>앱 옮기기</h3><p>dmg 를 열고 MacCrumbs 를 응용 프로그램 폴더로 끌어다 놓아요.</p></li>
+      <li><div class="n" aria-hidden="true">2</div><h3>보안 경고 넘기기</h3><p>macOS 15 이상은 시스템 설정 › 개인정보 보호 및 보안 맨 아래 그래도 열기, 14 이하는 앱을 우클릭 › 열기.</p></li>
+      <li><div class="n" aria-hidden="true">3</div><h3>전체 디스크 접근 권한</h3><p>휴지통·메일·다른 앱 폴더까지 보려면 설정에서 MacCrumbs 를 추가하고 앱을 다시 켜요.</p></li>
+    </ol>
+    <p class="install-tip">터미널이 편하면 2번 대신 <code>xattr -dr com.apple.quarantine /Applications/MacCrumbs.app</code><br>예전 CleanMac 을 쓰고 있었다면 CleanMac.app 은 지우고 새로 설치해 주세요.</p>
+  </section>
+
+
+  <section class="dark log">
+    <div class="wrap">
+      <h2 class="display">업데이트 기록</h2>
+      <ol class="log-list" data-log>
+        <li><div class="log-ver"><b>v0.6.0</b><span>2026. 12. 15.</span></div><div class="log-body">인텔 맥도 지원해요. 이름이 CleanMac 에서 MacCrumbs 로 바뀌었어요.</div></li>
+        <li><div class="log-ver"><b>v0.5.0</b><span>2026. 11. 25.</span></div><div class="log-body">영상 편집 캐시에서 찌꺼기와 리소스를 나눠 보여줘요. 실행 중인 앱은 종료하고 정리할 수 있어요.</div></li>
+        <li><div class="log-ver"><b>v0.4.1</b><span>2026. 11. 20.</span></div><div class="log-body">디스크·메모리 링 가운데 용량 표기를 알아보기 쉽게 바꿨어요.</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wrap note">
+    <div class="note-box">
+      <b>알아두세요</b>
+      애플 공증을 받지 않은 앱이라 첫 실행 때 경고가 한 번 떠요. 지운 항목은 <code>~/Library/Application Support/io.github.shjung84.maccrumbs/history/</code> 에 날짜별로 기록돼요. 문제가 있으면 <a href="https://github.com/shjung84/MacCrumbs/issues">이슈</a>로 알려 주세요.
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 shjung84</span>
+    <span>개인이 만든 앱이라 애플 개발자 서명이 없어요</span>
+  </div>
+</footer>
+
+<script type="module" src="../js/detail.js"></script>
+</body>
+</html>

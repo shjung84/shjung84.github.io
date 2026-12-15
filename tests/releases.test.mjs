@@ -77,3 +77,10 @@ test("formatDateDot 점 구분 두 자리", () => {
   assert.equal(formatDateDot("2026-12-15T05:40:28Z"), "2026.12.15");
   assert.equal(formatDateDot("2027-01-05T03:00:00Z"), "2027.01.05");
 });
+
+test("parseChanges 새 기능·바뀐 것·기능 섹션, ### 제목도 인식", () => {
+  const body = "## 새 기능\n- A\n  - 하위\n\n## 바뀐 것\n- **B**\n\n## 알아둘 것\n- 제외";
+  assert.deepEqual(parseChanges(body), ["A", "B"]);
+  assert.deepEqual(parseChanges("## CleanMac 0.4.1\n\n### 바뀐 것\n- C\n\n### 알아둘 것\n- D"), ["C"]);
+  assert.deepEqual(parseChanges("첫 공개 버전.\n\n## 기능\n- E\n\n## 설치\n- F"), ["E"]);
+});
