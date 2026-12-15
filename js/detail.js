@@ -5,6 +5,17 @@ import { renderDetailHead } from "./detail-head.js";
 
 const BASE = "../";
 
+// 업데이트 기록은 ?log=1 로 한 번 열면 이 브라우저에서만 표시, ?log=0 으로 해제
+function logVisible() {
+  const flag = new URLSearchParams(location.search).get("log");
+  if (flag === "1") localStorage.setItem("showLog", "1");
+  if (flag === "0") localStorage.removeItem("showLog");
+  return localStorage.getItem("showLog") === "1";
+}
+
+const logSection = document.querySelector("[data-log-section]");
+if (logSection && logVisible()) logSection.hidden = false;
+
 document.querySelectorAll("[data-proofread]").forEach(initProofread);
 
 function logItem(r, isFirst) {
@@ -32,7 +43,7 @@ async function main() {
   renderDetailHead(head, app, resolveRelease(releases, app.fallback), BASE);
 
   const log = document.querySelector("[data-log]");
-  if (log) {
+  if (log && !logSection?.hidden) {
     log.innerHTML = releases
       .map((r, i, arr) => logItem(r, i === arr.length - 1 && all.length < 10))
       .join("");
