@@ -43,15 +43,17 @@ export function renderDetailHead(root, app, rel, base = "") {
   copy.append(name);
   copy.append(el("p", {}, app.detail?.tagline ?? app.summary ?? ""));
 
+  wrap.append(copy);
+
+  // 다운로드 버튼은 헤더 오른쪽
   if (rel.dmg) {
-    const row = el("div", { class: "row" });
+    const row = el("div", { class: "row detail-head-actions" });
     const dl = el("a", { class: "btn btn-dark btn-dl", "data-dl": "", href: rel.dmg });
     dl.innerHTML = DOWNLOAD_ICON;
     dl.append(document.createTextNode(downloadLabel(app, rel)));
     row.append(dl);
-    copy.append(row);
+    wrap.append(row);
   }
 
-  wrap.append(copy);
   root.replaceChildren(wrap);
 }

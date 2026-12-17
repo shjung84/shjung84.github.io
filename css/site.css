@@ -144,8 +144,9 @@ kbd { font-family: inherit; }
 .detail-head img { width: 100px; height: 100px; display: block; flex: 0 0 auto; margin-top: -10px; }
 .detail-head-copy { flex: 1 1 420px; min-width: 0; }
 .detail-head h1 { margin: 0; font-size: clamp(30px, 3.4vw, 40px); line-height: 1.1; }
-.detail-head p { margin: 10px 0 18px; font-size: 13px; color: #4A4350; max-width: 28em; }
+.detail-head p { margin: 10px 0 0; font-size: 13px; color: #4A4350; max-width: 28em; }
 .detail-head .row { display: flex; gap: 12px 16px; flex-wrap: wrap; align-items: center; }
+.detail-head-actions { flex: 0 0 auto; align-self: center; margin-left: auto; justify-content: flex-end; }
 .tags-light { margin: 0 0 10px; gap: 6px; font-size: 11px; line-height: 1.6; }
 .detail-head .app-name { gap: 10px; }
 .detail-head .platforms li { border-color: var(--head-accent, var(--pink)); color: var(--head-accent, var(--pink)); font-size: 11px; padding: 0 8px; }
@@ -215,6 +216,8 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
 .note { padding-top: 40px; padding-bottom: 40px; }
 .note-box { background: var(--note-bg); border-radius: 13px; padding: 16px 20px; font-size: 12px; line-height: 1.75; }
 .note-box b { display: block; font-size: 13px; margin-bottom: 4px; }
+.note-box ul { margin: 0; padding-left: 1.1em; }
+.note-box li + li { margin-top: 2px; }
 
 @media (max-width: 720px) {
   :root { --pad: 18px; }
@@ -238,6 +241,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .
   .detail-head .wrap { padding-top: 28px; padding-bottom: 28px; gap: 14px; }
   .detail-head img { width: 72px; height: 72px; margin-top: 0; }
   .detail-head p { font-size: 13px; }
+  .detail-head-actions { flex: 1 1 100%; }
   .block { padding-top: 40px; padding-bottom: 40px; }
   .block h2, .log h2 { font-size: 22px; }
   .demo-copy h2 { font-size: 20px; }
